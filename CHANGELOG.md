@@ -5,6 +5,12 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions
 follow [Semantic Versioning](https://semver.org/). This file is generated at
 each release from the Conventional Commits: do not edit it by hand.
 
+## [1.3.1] - 2026-12-11
+
+### Fixed
+
+- make the manifest inside the image readable by Gladys ([825f4b5](https://github.com/William-De71/gladys-idfm/commit/825f4b5fed01733ad84bd4b6eb649834ac9ce9b5))
+
 ## [1.3.0] - 2026-10-25
 
 ### Added
@@ -40,6 +46,7 @@ each release from the Conventional Commits: do not edit it by hand.
 
 * Île-de-France Mobilités in real time: departures, traffic, scenes and widgets ([e25c9da](https://github.com/William-De71/gladys-idfm/commit/e25c9dacb96c0d62c1cd93b95a052f0d32f167a7))
 
+[1.3.1]: https://github.com/William-De71/gladys-idfm/compare/v1.3.0...v1.3.1
 [1.3.0]: https://github.com/William-De71/gladys-idfm/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/William-De71/gladys-idfm/compare/v1.1.1...v1.2.0
 [1.1.1]: https://github.com/William-De71/gladys-idfm/compare/v1.1.0...v1.1.1
